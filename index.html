@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calendário</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="calendario" id="calendario">
+      <div class="calendario__cabecalho">
+        <button id="anterior__mes">&lt;</button>
+        <div id="mes__ano"></div>
+        <button id="proximo__mes">&gt;</button>
+      </div>
+
+      <div>
+        <table class="tabela">
+          <thead>
+            <tr class="dias__semana">
+              <td>Dom</td>
+              <td>Seg</td>
+              <td>Ter</td>
+              <td>Qua</td>
+              <td>Qui</td>
+              <td>Sex</td>
+              <td>Sab</td>
+            </tr>
+          </thead>
+          <tbody class="dias" id="dias"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

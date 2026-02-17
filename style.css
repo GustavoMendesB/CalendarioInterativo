@@ -1,0 +1,51 @@
+body {
+  font-family: "Arial", sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: white;
+  margin: 0;
+  background: linear-gradient(to right, #8a38b5, #5806dd);
+}
+
+.calendario {
+  width: 320px;
+  border: 1px solid;
+  border-color: black;
+  background-color: white;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.calendario__cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background-color: #5b3fc0;
+}
+
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabela td {
+  text-align: center;
+  padding: 10px 0px;
+}
+
+.tabela tbody tr:last-child td {
+  padding: 5px 0;
+}
+
+.outroMes {
+  color: #aaa;
+  opacity: 0.7;
+}
+
+button {
+  border-radius: 5px;
+}
